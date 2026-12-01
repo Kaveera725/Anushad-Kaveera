@@ -123,6 +123,64 @@ export const projectScreenshotsConfig = {
     ],
   },
 
+  // AgroLink — Direct Agricultural Trade Platform
+  'agrolink': {
+    folder: 'agrolink',
+    title: 'AgroLink — Direct Agricultural Trade Platform',
+    images: [
+      {
+        file: '1.png',
+        title: '01. AgroLink Sign-In & Direct Trade Portal',
+        caption: 'Authentication portal introducing AgroLink’s direct farm-to-buyer marketplace with zero middlemen, fair market prices, and 25-district delivery.',
+      },
+      {
+        file: '2.png',
+        title: '02. Role-Based Account Registration (Farmer / Buyer)',
+        caption: 'Dual-role onboarding screen allowing users to register as either a Farmer (grow & sell produce) or a Commercial Buyer (browse & order direct).',
+      },
+      {
+        file: '3.png',
+        title: '03. Farmer Control Center & Operations Dashboard',
+        caption: 'Farmer dashboard displaying wallet balance, total direct wholesale revenue, active listings, pending orders requiring action, and active crop cycles.',
+      },
+      {
+        file: '4.png',
+        title: '04. Produce Marketplace & District Filtering',
+        caption: 'Searchable agricultural marketplace with category tabs, district filtering, price sorting, stock availability, and direct WhatsApp/call actions.',
+      },
+      {
+        file: '5.png',
+        title: '05. Live Market Prices & Direct Savings Benchmarks',
+        caption: 'Transparent daily price comparison cards contrasting direct farm-gate prices against official retail market rates with percentage savings.',
+      },
+      {
+        file: '6.png',
+        title: '06. Farmer Earnings, Wallet & Audit Ledger',
+        caption: 'Financial ledger tracking current balance, gross produce credits, refunds/reversals, and an append-only transaction history.',
+      },
+      {
+        file: '7.png',
+        title: '07. Farmer Order Management & Fulfillment Queue',
+        caption: 'Order tracking view showing delivery/pickup modes, payment status, confirmation state, and itemized grand totals.',
+      },
+      {
+        file: '8.png',
+        title: '08. Commercial Buyer Dashboard & Order Progress',
+        caption: 'Buyer workspace summarizing total spend, active orders in confirmation or transit, and step-by-step fulfillment progress bars.',
+      },
+      {
+        file: '9.png',
+        title: '09. Produce Listing Details, Price Benchmark & Map',
+        caption: 'Detailed product view with Pettah wholesale price benchmark slider, available stock, interactive field location map, and direct order action.',
+      },
+      {
+        file: '10.png',
+        title: '10. Admin Platform Performance & Analytics Console',
+        caption: 'Full-featured admin console with SQL-aggregated KPIs (users, listings, orders, GMV, AOV), daily order/value charts, PDPA requests, and audit controls.',
+      },
+    ],
+  },
+
   // Hotel Menu Manager
   'hotel-menu-manager': {
     folder: 'hotel-menu-manager',

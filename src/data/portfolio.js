@@ -409,6 +409,20 @@ export const projects = [
     },
   },
   {
+    id: 'agrolink',
+    title: 'AgroLink — Direct Agricultural Trade Platform',
+    year: '2026',
+    bullets: [
+      'Direct farm-to-buyer marketplace connecting Sri Lankan growers and commercial buyers without middlemen.',
+      'Multi-role dashboards for Farmers, Buyers, and Admins with order tracking, wallet ledger, and PDPA data requests.',
+      'Real-time Pettah wholesale price benchmarks, district filtering, and interactive field location maps.',
+      'SQL-aggregated admin analytics console tracking GMV, AOV, daily order volume, and verification workflows.',
+    ],
+    tags: ['Python', 'Flask', 'SQL', 'RBAC', 'Marketplace', 'Analytics', 'Maps'],
+    github: 'https://github.com/Kaveera725',
+    category: 'Full-Stack',
+  },
+  {
     id: 'tourmateai',
     title: 'TourMateAI — AI Travel Planner',
     year: '2026',
