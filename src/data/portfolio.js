@@ -423,6 +423,81 @@ export const projects = [
     category: 'Full-Stack',
   },
   {
+    id: 'daily-vita-mobileapp',
+    title: 'DailyVita — Offline-First Health & Fitness Android App',
+    year: '2026',
+    bullets: [
+      'Flutter 3.47 & Dart 3.13 Material 3 Android app unifying workouts, nutrition, hydration, sleep, and mood into one Wellness Score ring.',
+      'Offline-first MVVM + Repository architecture with Drift (SQLite) local persistence and automatic Cloud Firestore sync (last-write-wins + soft deletes).',
+      'Four-mode workout engine (strength, bodyweight, distance, timed), rest timer, PR detection, and per-100 g nutrition auto-calculation.',
+      '209 automated tests (~86% domain coverage), GitHub Actions CI, and signed arm64 release APK (R8 shrinking, ~26 MB).',
+    ],
+    tags: ['Flutter', 'Dart', 'Riverpod', 'Drift (SQLite)', 'Firebase', 'Offline-First', 'GitHub Actions'],
+    github: 'https://github.com/Kaveera725',
+    category: 'Mobile',
+    details: {
+      tagline: 'Your daily health, in one place — an offline-first Material 3 Android app replacing fragmented trackers with a unified Wellness Score.',
+      problem:
+        'Managing daily fitness routines often requires juggling separate apps for workouts, calorie counting, water intake, sleep, and mood — most of which fail or stall without an active internet connection.',
+      solution:
+        'DailyVita consolidates account onboarding, workouts, meal planning, hydration, sleep, mood journaling, and progress analytics into a single Material 3 app powered by a custom Wellness Score ring (VitaRing) and offline-first Drift + Firestore sync.',
+      myRole:
+        'Designed and engineered the complete Flutter Android application end-to-end: 10 initial wireframes, layered MVVM + Repository architecture, Drift SQLite schema (v1 to v7 migrations), Firebase Auth & Firestore security rules, 209 automated tests, GitHub Actions CI, and signed arm64 release packaging.',
+      keyFeatures: [
+        {
+          title: 'Animated Dashboard & VitaRing',
+          desc: 'Summarizes daily health with an animated Wellness Score ring, streak card (VitaStreakCard), sync status chip (VitaSyncChip), calories, water, sleep, mood, and today’s workout.',
+        },
+        {
+          title: 'Four-Mode Workout & Active Session Engine',
+          desc: 'Full CRUD with search, filters, reusable routines, and weekly plans across strength, bodyweight, distance, and timed exercises — plus live set checklists, rest timers, previous results, and personal-best (PR) detection.',
+        },
+        {
+          title: 'Smart Nutrition & Meal Planner',
+          desc: 'Separate amount/unit inputs (g, ml, serving) with per-100 g auto-calculation, day-by-day meal planning, My Foods library, Copy Day, and one-tap logging.',
+        },
+        {
+          title: 'Offline-First Drift & Firestore Sync',
+          desc: 'Every write lands in local Drift (SQLite) as pending first. SyncService pushes to Cloud Firestore when online, pulls newer changes using last-write-wins by updatedAt, and handles soft deletes with 15-second timeouts.',
+        },
+        {
+          title: 'Habits, Mood Journal & Progress Analytics',
+          desc: 'Water and sleep tracking, streaks, a once-per-day mood & energy journal, week/month charts, weight trend with BMI, badges, and weekly insights.',
+        },
+        {
+          title: 'Accessibility, Themes & Release Hardening',
+          desc: 'Material 3 light and dark themes (teal #00796B, Inter font), 48 dp touch targets, ≥4.5:1 contrast, semantic labels, 2.0x text scaling, reduced-motion support, and signed arm64 APK with R8 shrinking.',
+        },
+      ],
+      techStack: [
+        { area: 'Mobile Framework', tools: 'Flutter 3.47.0, Dart 3.13.0, Material 3 (Light & Dark Themes)' },
+        { area: 'State & Routing', tools: 'Riverpod, go_router (5-tab shell + stacked detail routes)' },
+        { area: 'Local Storage & Sync', tools: 'Drift (SQLite, schema v1–v7 migrations), Offline-First SyncService' },
+        { area: 'Backend & Auth', tools: 'Firebase Auth, Cloud Firestore (per-user security rules)' },
+        { area: 'Testing & CI/CD', tools: '209 Automated Tests (~55% overall / 86% domain coverage), GitHub Actions CI' },
+        { area: 'Release Build', tools: 'Signed arm64 Release APK (~26 MB), R8 Code Shrinking, com.e195569.dailyvita' },
+      ],
+      challenges: [
+        {
+          title: 'Four-Mode Exercise Redesign',
+          desc: 'Replaced a rigid single-form workout input that could not cleanly log running, push-ups, or yoga with a polymorphic 4-type exercise model (strength, bodyweight, distance, timed) and automatic pace calculation.',
+        },
+        {
+          title: 'Structured Meal Amounts & Per-100 g Math',
+          desc: 'Eliminated users typing quantities into meal names by introducing a dedicated amount + unit selector paired with real-time per-100 g macro scaling.',
+        },
+        {
+          title: 'Safe Schema Migrations & Sync Conflicts',
+          desc: 'Built non-destructive Drift SQLite migrations from v1 to v7 and deterministic last-write-wins conflict resolution with soft deletes.',
+        },
+        {
+          title: 'Android Build & Release Tooling',
+          desc: 'Resolved OneDrive file locks, slow Gradle downloads, keystore signing configuration, Android SDK 37 requirements, and Firebase package-name alignment.',
+        },
+      ],
+    },
+  },
+  {
     id: 'tourmateai',
     title: 'TourMateAI — AI Travel Planner',
     year: '2026',

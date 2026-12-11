@@ -8,7 +8,7 @@ import { projects } from '../data/portfolio';
 import { hasScreenshots, getScreenshotCount, getPrimaryScreenshot } from '../data/projectScreenshots';
 import { fadeUp, viewportOnce } from '../lib/motion';
 
-const FILTERS = ['All', 'Cloud & IaC', 'Containers', 'Full-Stack', 'Networking', 'Machine Learning (ML)'];
+const FILTERS = ['All', 'Cloud & IaC', 'Containers', 'Full-Stack', 'Mobile', 'Networking', 'Machine Learning (ML)'];
 
 const featuredProjects = projects.filter((p) => p.featured);
 const gridProjects = projects.filter((p) => !p.featured);

@@ -181,6 +181,109 @@ export const projectScreenshotsConfig = {
     ],
   },
 
+  // DailyVita — Offline-First Health & Fitness Android App
+  'daily-vita-mobileapp': {
+    folder: 'daily-vita-mobileapp',
+    title: 'DailyVita — Offline-First Health & Fitness App',
+    images: [
+      {
+        file: '1.png',
+        title: '01. DailyVita Sign-In & Brand Launch',
+        caption: 'Material 3 authentication screen with Firebase Auth integration, password visibility toggle, password reset, and registration flow.',
+      },
+      {
+        file: '2.png',
+        title: '02. Account Registration & Validation',
+        caption: 'Account creation form with inline validation (minimum 8 characters with a number) and seamless onboarding into DailyVita.',
+      },
+      {
+        file: '3.png',
+        title: '03. Home Dashboard & VitaRing Wellness Score',
+        caption: 'Animated VitaRing Wellness Score (0–100), streak tracker, calories, water, sleep, mood, today’s workout, and VitaSyncChip pending sync indicator.',
+      },
+      {
+        file: '4.png',
+        title: '04. Profile, Daily Goals & Body Metrics',
+        caption: 'Customizable daily targets for calories, water, sleep, and body weight with automatic BMI calculation and smart goal recalculation.',
+      },
+      {
+        file: '5.png',
+        title: '05. Habits Tracker — Water, Sleep & Daily Checklist',
+        caption: 'Interactive hydration counter (+1 glass), sleep logging, daily habit completion checklist, and streak tracking.',
+      },
+      {
+        file: '6.png',
+        title: '06. Once-Per-Day Mood & Energy Journal',
+        caption: 'Mood selector (Rough to Great), 1–5 energy slider, optional reflection notes, 7-day averages, and entry management.',
+      },
+      {
+        file: '7.png',
+        title: '07. Workouts Library — Search, Filters & Templates',
+        caption: 'Full workout CRUD with live search, category filters (Strength, Cardio, Bodyweight), reusable templates, and weekly training plan.',
+      },
+      {
+        file: '8.png',
+        title: '08. Active Workout Session & Live Pace',
+        caption: 'Real-time workout execution tracking distance, duration, live pace calculation (min/km), set completion, and rest timer controls.',
+      },
+      {
+        file: '9.png',
+        title: '09. Post-Workout Summary & Personal Bests',
+        caption: 'Session summary displaying total time, completed sets, volume, personal best (PR) detection, and estimated calories burned.',
+      },
+      {
+        file: '10.png',
+        title: '10. Nutrition Dashboard & Macro Targets',
+        caption: 'Daily calorie and macro progress (Protein, Carbs, Fat) with offline-first meal logging, meal planner shortcut, and Copy Yesterday.',
+      },
+      {
+        file: '11.png',
+        title: '11. Add Meal — Separate Amount & Per-100 g Mode',
+        caption: 'Dedicated quantity and unit selector (g, ml, serving) with quick-add presets and per-100 g or total nutrition entry.',
+      },
+      {
+        file: '12.png',
+        title: '12. Weekly Meal Planner & My Foods',
+        caption: 'Day-by-day meal planning calendar with calorie/macro totals, Copy Day, and one-tap logging from saved meals.',
+      },
+      {
+        file: '13.png',
+        title: '13. Progress Analytics & Personal Records',
+        caption: 'Weight trend chart, best streak, average wellness score, total distance, fastest pace, and bodyweight rep records.',
+      },
+      {
+        file: '14.png',
+        title: '14. Profile & Smart Goal Recalculation',
+        caption: 'User profile overview with editable display name, daily goal configuration, and BMI status badge.',
+      },
+      {
+        file: '15.png',
+        title: '15. Preferences, Units & Offline Sync Controls',
+        caption: 'Theme selector (System/Light/Dark), kg/lb and km/mi unit toggles, reminder nudges, manual Sync Now, and pending-changes status.',
+      },
+      {
+        file: '16.png',
+        title: '16. Dark Mode Dashboard & VitaRing',
+        caption: 'Material 3 dark theme preserving 4.5:1+ contrast across the Wellness Score ring, metric cards, and 5-tab navigation bar.',
+      },
+      {
+        file: '17.png',
+        title: '17. Dark Mode Settings & Sync Status',
+        caption: 'Dark theme preferences view showcasing active Dark mode selection, unit toggles, and offline sync ledger.',
+      },
+      {
+        file: '18.png',
+        title: '18. Nutrition Validation & Auto-Calculation',
+        caption: 'Inline form validation paired with real-time per-100 g macro scaling and Save as My Food shortcut.',
+      },
+      {
+        file: '19.png',
+        title: '19. Exercise-Type Redesign (4 Modes)',
+        caption: 'Modal supporting Strength, Bodyweight, Distance, and Timed exercises with dynamic fields and automatic pace calculation.',
+      },
+    ],
+  },
+
   // Hotel Menu Manager
   'hotel-menu-manager': {
     folder: 'hotel-menu-manager',
